@@ -12,7 +12,7 @@ using System.Windows.Forms;
 namespace _3NLIDTS_ChristianGabbert_04_CSharp
 {
     public partial class Form1 : Form
-    {
+    {   
         public Form1()
         {
             InitializeComponent();
